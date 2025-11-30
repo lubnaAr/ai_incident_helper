@@ -1,0 +1,12 @@
+2025-11-30 17:36:43 | IR_20251130_173639 | John shouted at staff near the lobby entrance. | Perp: John | Loc: near the lobby entrance | Viol: shouted at staff
+2025-11-30 17:36:58 | IR_20251130_173656 | A teen was running around the Children’s Area and bumped into others | Perp: teen | Loc: Children’s Area | Viol: bumped into others
+2025-11-30 17:37:18 | IR_20251130_173716 | Sita pushed Rina near the circulation desk | Perp: Sita | Loc: circulation desk | Viol: pushed
+2025-11-30 17:37:34 | IR_20251130_173732 | Patron threw a book at the help desk | Perp: Patron | Loc: None | Viol: threw
+2025-11-30 17:37:51 | IR_20251130_173749 | Ram was yelling aggressively in the study room | Perp: Ram | Loc: study room | Viol: yelling aggressively
+2025-11-30 17:39:28 | IR_20251130_173926 | A patron reported that earlier in the afternoon, around 3 PM, Rohit began arguin... | Perp: Rohit, Karan | Loc: behind Stack 4, near the seating area behind Stack 4 | Viol: argued loudly
+2025-11-30 17:39:29 | IR_20251130_173928 | Other visitors nearby moved away due to the disturbance. | Perp: Unknown | Loc: nearby | Viol: disturbance
+2025-11-30 17:40:30 | IR_20251130_174028 | At approximately 11:45 AM, a witness informed staff that a teenage boy wearing a... | Perp: teen | Loc: Computer Lab corridor, exit | Viol: scribbling on wall
+2025-11-30 18:36:40 | IR_20251130_183634 | ram shouted rina kitechen
+2025-11-30 18:43:04 | IR_20251130_184300 | ram shouted rina hall
+2025-11-30 18:48:03 | IR_20251130_184801 | rame pushed killain terrace
+2025-11-30 18:48:26 | IR_20251130_184824 | ram shouted lobby

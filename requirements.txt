@@ -1,0 +1,6 @@
+- Python 3.10+ (tested locally)
+- [Ollama](https://ollama.com/) installed and running
+- Model pulled, e.g.:
+
+```bash
+ollama pull llama3.2

@@ -1,0 +1,75 @@
+
+######################################################################
+Feedback Timestamp : 2025-11-29 12:28:03
+Report ID          : IR_20251129_122724
+Category           : violation
+User Feedback      : He was shouting , it should be blah
+
+Original Description:
+Ram was shouting at the staff in the hall
+
+Current Extracted Entities:
+  Perpetrators : Ram
+  Locations    : hall
+  Violations   : shouting
+######################################################################
+
+######################################################################
+Feedback Timestamp : 2025-11-29 12:31:19
+Report ID          : IR_20251129_123041
+Category           : perpetrators
+User Feedback      : Unknown
+
+Original Description:
+Ram shouting
+
+Current Extracted Entities:
+  Perpetrators : Unknown
+  Locations    : Ram shouting
+  Violations   : shouting
+######################################################################
+
+######################################################################
+Feedback Timestamp : 2025-11-29 12:34:27
+Report ID          : IR_20251129_123400
+Category           : perpetrators
+User Feedback      : Wrong name and location
+
+Original Description:
+ram shouting
+
+Current Extracted Entities:
+  Perpetrators : Unknown
+  Locations    : ram
+  Violations   : shouting
+######################################################################
+
+######################################################################
+Feedback Timestamp : 2025-11-29 12:39:16
+Report ID          : IR_20251129_123400
+Category           : locations
+User Feedback      : exit
+
+Original Description:
+ram shouting
+
+Current Extracted Entities:
+  Perpetrators : Unknown
+  Locations    : ram
+  Violations   : shouting
+######################################################################
+
+######################################################################
+Feedback Timestamp : 2025-11-29 12:40:19
+Report ID          : IR_20251129_123955
+Category           : perpetrators, locations, violations
+User Feedback      : no info visible
+
+Original Description:
+ram talking
+
+Current Extracted Entities:
+  Perpetrators : Unknown
+  Locations    : None
+  Violations   : None
+######################################################################
